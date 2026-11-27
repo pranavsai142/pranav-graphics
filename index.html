@@ -22,7 +22,7 @@
       line-height: 1.45;
     }
     main {
-      max-width: 52rem;
+      max-width: 58rem;
       margin: 0 auto;
       padding: 3.5rem 1.4rem 5rem;
     }
@@ -46,7 +46,7 @@
       border: 0;
     }
     article { margin-bottom: 2.75rem; }
-    article h2 {
+    article h2, main > h2 {
       font-size: 1.15rem;
       font-weight: 600;
       margin: 0 0 0.4rem;
@@ -78,6 +78,21 @@
       aspect-ratio: 9 / 16;
       height: auto;
     }
+    .pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem 1.25rem;
+      margin-bottom: 2.75rem;
+    }
+    .pair article { margin-bottom: 0; }
+    .pair h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0 0 0.35rem;
+    }
+    @media (max-width: 720px) {
+      .pair { grid-template-columns: 1fr; }
+    }
     footer {
       color: var(--mute);
       font-size: 0.85rem;
@@ -96,21 +111,6 @@
       </p>
     </header>
     <hr class="rule" />
-
-    <article>
-      <h2>Saturn Surfer</h2>
-      <p class="note">
-        Isometric shooter in Java for Computer Graphics. Class project.
-      </p>
-      <div class="frame portrait">
-        <iframe
-          src="https://www.youtube.com/embed/vdPfzEGty4A"
-          title="Saturn Surfer: isometric shooter in Java"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-          loading="lazy"></iframe>
-      </div>
-    </article>
 
     <article>
       <h2>Oceanscape</h2>
@@ -145,42 +145,60 @@
     </article>
 
     <article>
-      <h2>Foil — author, pressure, streamlines</h2>
+      <h2>Saturn Surfer</h2>
       <p class="note">
-        Build a lifting foil in the editor, open analysis, read the pressure field
-        and streamlines. Same session: geometry in, flow on screen.
+        Isometric shooter in Java for Computer Graphics. Class project.
       </p>
-      <div class="frame">
+      <div class="frame portrait">
         <iframe
-          src="https://www.youtube.com/embed/FZIrumJmz14"
-          title="Foil: pressure field and streamlines"
+          src="https://www.youtube.com/embed/vdPfzEGty4A"
+          title="Saturn Surfer: isometric shooter in Java"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen
           loading="lazy"></iframe>
       </div>
     </article>
 
-    <article>
-      <h2>Foil in flight — dynamics and contact</h2>
-      <p class="note">
-        Lifting foil under live dynamics. Other rigid bodies bounce off it in
-        the simulation world.
-      </p>
-      <div class="frame">
-        <iframe
-          src="https://www.youtube.com/embed/qbbpBBDE_TQ"
-          title="Foil with dynamics and bouncing physics bodies"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-          loading="lazy"></iframe>
-      </div>
-    </article>
+    <h2>C++ / Metal — in progress</h2>
+    <p class="note" style="margin-top:-0.15rem;margin-bottom:1rem">
+      Tech demos on a personal engine, not a finished game. Same loop: author
+      geometry, solve, watch it move.
+    </p>
+    <div class="pair">
+      <article>
+        <h3>Foil — pressure &amp; streamlines</h3>
+        <p class="note">
+          Author a lifting foil, open analysis, read pressure and streamlines.
+        </p>
+        <div class="frame">
+          <iframe
+            src="https://www.youtube.com/embed/FZIrumJmz14"
+            title="Foil: pressure field and streamlines"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            loading="lazy"></iframe>
+        </div>
+      </article>
+      <article>
+        <h3>Foil in flight — dynamics</h3>
+        <p class="note">
+          Live 6DOF. Other rigid bodies bounce off the foil.
+        </p>
+        <div class="frame">
+          <iframe
+            src="https://www.youtube.com/embed/qbbpBBDE_TQ"
+            title="Foil with dynamics and bouncing physics bodies"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+            loading="lazy"></iframe>
+        </div>
+      </article>
+    </div>
 
     <article>
       <h2>Sphere patch — contact bounce</h2>
       <p class="note">
-        High-order sphere patch in Metal. Rigid body + contact: drop, restitution,
-        stay on the floor.
+        High-order sphere patch in Metal. Drop, restitution, stay on the floor.
       </p>
       <div class="frame">
         <iframe
@@ -192,7 +210,7 @@
       </div>
     </article>
 
-    <footer>KSP2D · Oceanscape · Saturn Surfer · personal C++ / Metal engine.</footer>
+    <footer>Oceanscape · KSP2D · Saturn Surfer · C++ / Metal demos.</footer>
   </main>
 </body>
 </html>
