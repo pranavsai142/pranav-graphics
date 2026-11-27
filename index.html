@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pranav Sai — Graphics</title>
+  <style>
+    :root {
+      --bg: #14120f;
+      --paper: #1c1915;
+      --ink: #f0ebe3;
+      --mute: #a89f93;
+      --line: #3a342c;
+      --accent: #c4a574;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      line-height: 1.45;
+    }
+    main {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 3.5rem 1.4rem 5rem;
+    }
+    header h1 {
+      font-size: 1.85rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin: 0 0 0.35rem;
+    }
+    header p {
+      margin: 0;
+      color: var(--mute);
+      font-size: 0.98rem;
+    }
+    header a { color: var(--accent); text-decoration: none; }
+    header a:hover { text-decoration: underline; }
+    .rule {
+      height: 1px;
+      background: var(--line);
+      margin: 1.75rem 0 2.25rem;
+      border: 0;
+    }
+    article { margin-bottom: 2.75rem; }
+    article h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin: 0 0 0.4rem;
+    }
+    article .note {
+      color: var(--mute);
+      font-size: 0.92rem;
+      margin: 0 0 0.9rem;
+    }
+    .frame {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      background: #000;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .frame.portrait {
+      width: min(20rem, 100%);
+      padding-bottom: 0;
+      aspect-ratio: 9 / 16;
+      height: auto;
+    }
+    footer {
+      color: var(--mute);
+      font-size: 0.85rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Pranav Sai</h1>
+      <p>
+        Real-time graphics &amp; simulation · C++ / Metal · ray tracing<br />
+        <a href="mailto:pranavsai142@gmail.com">pranavsai142@gmail.com</a>
+        · Orlando, FL
+      </p>
+    </header>
+    <hr class="rule" />
+
+    <article>
+      <h2>Saturn Surfer</h2>
+      <p class="note">
+        Isometric shooter in Java for Computer Graphics. Class project.
+      </p>
+      <div class="frame portrait">
+        <iframe
+          src="https://www.youtube.com/embed/vdPfzEGty4A"
+          title="Saturn Surfer: isometric shooter in Java"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </article>
+
+    <article>
+      <h2>Oceanscape</h2>
+      <p class="note">
+        Ray tracing and ray marching; Snell’s law (reflection / refraction)
+        from first principles.
+      </p>
+      <div class="frame">
+        <iframe
+          src="https://www.youtube.com/embed/15Odf4_apPE"
+          title="Oceanscape: ray tracing, ray marching, Snell's law"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </article>
+
+    <article>
+      <h2>KSP2D</h2>
+      <p class="note">
+        30-minute demo: design a foil, take off, fly, land, then go to orbit
+        with orbital mechanics. Real-time potential-flow / BEM (Python).
+      </p>
+      <div class="frame">
+        <iframe
+          src="https://www.youtube.com/embed/Hfzop1ZV0Cw"
+          title="KSP2D: foil, flight, landing, orbit"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </article>
+
+    <article>
+      <h2>Foil — author, pressure, streamlines</h2>
+      <p class="note">
+        Build a lifting foil in the editor, open analysis, read the pressure field
+        and streamlines. Same session: geometry in, flow on screen.
+      </p>
+      <div class="frame">
+        <iframe
+          src="https://www.youtube.com/embed/FZIrumJmz14"
+          title="Foil: pressure field and streamlines"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </article>
+
+    <article>
+      <h2>Foil in flight — dynamics and contact</h2>
+      <p class="note">
+        Lifting foil under live dynamics. Other rigid bodies bounce off it in
+        the simulation world.
+      </p>
+      <div class="frame">
+        <iframe
+          src="https://www.youtube.com/embed/qbbpBBDE_TQ"
+          title="Foil with dynamics and bouncing physics bodies"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </article>
+
+    <article>
+      <h2>Sphere patch — contact bounce</h2>
+      <p class="note">
+        High-order sphere patch in Metal. Rigid body + contact: drop, restitution,
+        stay on the floor.
+      </p>
+      <div class="frame">
+        <iframe
+          src="https://www.youtube.com/embed/8x6vpppITuI"
+          title="Sphere patch bouncing in Metal"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </article>
+
+    <footer>KSP2D · Oceanscape · Saturn Surfer · personal C++ / Metal engine.</footer>
+  </main>
+</body>
+</html>
